@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Insteins.FM</title>
+<meta name="description" content="Insteins.FM: a free scrobbling web app. Now playing, recent tracks, top charts, weekly stats and Who Knows.">
+<meta name="theme-color" content="#04043c">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/img/logo-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div id="intro" aria-hidden="true"><img src="/img/logo-512.png" width="168" height="168" alt=""></div>
+<header class="top">
+  <a class="brand" href="#/"><img src="/img/logo-64.png" width="30" height="30" alt=""><span id="title">Insteins.FM</span></a>
+  <a class="hex" href="#/info" aria-label="Web info">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/><circle cx="12" cy="12" r="3.6"/></svg>
+  </a>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" id="tabs" hidden>
+  <a href="#/home" data-t="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="#/top" data-t="top"><svg viewBox="0 0 24 24"><path d="M4 20V10h4v10zm6 0V4h4v16zm6 0v-7h4v7z"/></svg>Top</a>
+  <a href="#/weekly" data-t="weekly"><svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zm2 4v9h12V9zM8 2h2v4H8zm6 0h2v4h-2z"/></svg>Weekly</a>
+  <a href="#/whoknows" data-t="whoknows"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm7 1a3 3 0 100-6 3 3 0 000 6zM2 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5zm14.5-5c3 .2 5.5 1.9 5.5 5h-4.5c0-2-.4-3.7-1-5z"/></svg>Who Knows</a>
+  <a href="#/me" data-t="me"><svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 100-9 4.5 4.5 0 000 9zm-8 9c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5z"/></svg>Me</a>
+</nav>
+<script src="/config.js"></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
